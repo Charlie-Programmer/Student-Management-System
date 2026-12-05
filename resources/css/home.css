@@ -1,4 +1,4 @@
-
+/* 
 :root {
     --alice-blue: #e8f1f2;
     --celadon: #b3efb2;
@@ -398,7 +398,7 @@ button[type="submit"] {
     }
 }
 
-/* Hide Scrollbar */
+
 
 html,
 body {
@@ -418,4 +418,4 @@ body::-webkit-scrollbar {
 
 *::-webkit-scrollbar {
     display: none;
-}
+} */

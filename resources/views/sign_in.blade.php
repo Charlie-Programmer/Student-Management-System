@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sign In</title>
 
-@vite(['resources/css/home.css', 'resources/js/app.js'])
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 
 <body>

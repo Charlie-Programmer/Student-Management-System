@@ -62,7 +62,7 @@ class StudentController extends Controller
                 'required',
                 'email',
                 'max:100',
-                Rule::unique('students', 'email')->ignore($student?->id),
+                Rule::unique('student_management', 'email')->ignore($student?->id),
             ],
             'gender' => 'required|in:Male,Female,Other',
             'birth_date' => 'required|date|before_or_equal:today',

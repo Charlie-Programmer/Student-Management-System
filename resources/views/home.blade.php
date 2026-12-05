@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Student Management</title>
 
-@vite(['resources/css/home.css', 'resources/js/app.js'])
+<link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 
 <body>
@@ -158,16 +158,12 @@
         <table class="records-table">
             <thead>
                 <tr>
-                    <th>ID</th>
-                    <th>First name</th>
-                    <th>Last name</th>
-                    <th>Middle initial</th>
+                    <th>Student ID</th>
+                    <th>Student Name</th>
                     <th>Email</th>
                     <th>Gender</th>
                     <th>Birth date</th>
                     <th>Course</th>
-                    <th>Created at</th>
-                    <th>Updated at</th>
                     <th>Action</th>
                 </tr>
             </thead>
@@ -177,15 +173,11 @@
                 @forelse($students as $student)
                     <tr>
                         <td>{{ $student->id }}</td>
-                        <td>{{ $student->first_name }}</td>
-                        <td>{{ $student->last_name }}</td>
-                        <td>{{ $student->middle_initial }}</td>
+                        <td>{{ $student->first_name . ' ' . $student->last_name . ' ' . $student->middle_initial . '.' }}</td>
                         <td>{{ $student->email }}</td>
                         <td>{{ $student->gender }}</td>
                         <td>{{ $student->birth_date }}</td>
                         <td>{{ $student->course }}</td>
-                        <td>{{ $student->created_at }}</td>
-                        <td>{{ $student->updated_at }}</td>
 
                         <td>
                             <div class="actions">
